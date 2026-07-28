@@ -1,0 +1,2 @@
+# Project dependencies for Python-based ML, API, and dashboard components.
+# Add packages here as the project evolves.
